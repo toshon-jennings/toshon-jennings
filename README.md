@@ -283,6 +283,20 @@ Manage dotenvx environment files from a local interface — browse, edit, and ru
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [DMG Background Skill](https://github.com/toshon-jennings/Agent-Rules-Suite/tree/main/skills/dmg-background)
+
+electron-builder DMG background art with automated Finder-window verification; catches the plain-window bug in electron-builder 24.x–26.4.1.
+
+`Python` · `Bash` · `Agent Skill` · `MIT`
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <br>
