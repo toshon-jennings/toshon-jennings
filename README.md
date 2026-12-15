@@ -297,7 +297,7 @@ electron-builder DMG background art with automated Finder-window verification; c
 
 ### [Presswork](https://github.com/toshon-jennings/presswork)
 
-Browser-based desktop publisher for Microsoft Publisher (.pub) files: best-effort import, real editing, PDF/PNG export. Documents never leave your device.
+Browser-based desktop publisher for Microsoft Publisher (.pub) files: real editing, embedded-font PDF export at original layout positions. Documents never leave your device.
 
 `React` · `TypeScript` · `Vite`
 
