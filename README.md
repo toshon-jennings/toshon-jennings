@@ -57,6 +57,7 @@ const toshon = {
 - 🚢 Versed x StudioOS — integration shipped (v2.13.73 + v0.4.15) and approved on the Google Workspace Marketplace
 - 🚢 Puck — M8 shipped: Calendar/Reminders/Contacts + desktop-window tools behind per-turn consent; M9 quick chat committed for 0.11.0 — summon over any app, type without losing focus
 - 🧷 Klipit — v0.4.5 live on the Chrome Web Store (first approval since June); save-a-link memory with a graph, local-first
+- 🖨️ Presswork — text wrap through .pub import verified end-to-end: 179 tests + 14 headless browser checks green; live fields, Word paste cleanup, and CSV merge in the same build
 - 🚧 Next — signed DMG release and installed-app permission continuity for Puck 0.11.0
 
 <br>
