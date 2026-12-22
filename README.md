@@ -58,6 +58,7 @@ const toshon = {
 - 🚢 Puck — M8 shipped: Calendar/Reminders/Contacts + desktop-window tools behind per-turn consent; M9 quick chat committed for 0.11.0 — summon over any app, type without losing focus
 - 🧷 Klipit — v0.4.5 live on the Chrome Web Store (first approval since June); save-a-link memory with a graph, local-first
 - 🖨️ Presswork — text wrap through .pub import verified end-to-end: 179 tests + 14 headless browser checks green; live fields, Word paste cleanup, and CSV merge in the same build
+- 🚢 OpenCode Rig 0.3.4 — paste an image straight into the integrated terminal and it lands as a file path your agent can read; end-to-end with a regression test, and the 0.3.2 fallback is gone
 - 🚧 Next — signed DMG release and installed-app permission continuity for Puck 0.11.0
 
 <br>
