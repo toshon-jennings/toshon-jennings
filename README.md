@@ -59,7 +59,7 @@ const toshon = {
 - 🧷 Klipit — v0.4.5 live on the Chrome Web Store (first approval since June); save-a-link memory with a graph, local-first
 - 🖨️ Presswork — text wrap through .pub import verified end-to-end: 179 tests + 14 headless browser checks green; live fields, Word paste cleanup, and CSV merge in the same build
 - 🚢 OpenCode Rig 0.3.4 — paste an image straight into the integrated terminal and it lands as a file path your agent can read; end-to-end with a regression test, and the 0.3.2 fallback is gone
-- 📖 Riffle — flipbooks with a pulse: real page-turn physics and recorded paper sounds; my 134-page book manuscript now reads like a book at riffle.studioos.dev
+- 📖 Turnabook (was Riffle) - flipbooks with a pulse: page-turn physics, recorded paper sounds, no forced badge, files never leave your browser; my 134-page book manuscript reads like a book at turnabook.studioos.dev
 - 🚧 Next — signed DMG release and installed-app permission continuity for Puck 0.11.0
 
 <br>
