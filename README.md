@@ -114,6 +114,15 @@ Structured workspace for documentation, knowledge management, and project coordi
 </td>
 </tr>
 <tr>
+<td colspan="2" width="100%" valign="top">
+
+### [Turnabook](https://turnabook.studioos.dev)
+
+Flipbooks with a pulse: page-turn physics, recorded paper sounds, no forced badge. Files never leave your browser.
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Perci](https://github.com/toshon-jennings/perci)
